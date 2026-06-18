@@ -32,8 +32,6 @@ public class Main {
 
                 CuentaBancaria cuenta = new CuentaBancaria();
 
-                Movimiento movimiento1 = new Transferencia();
-                movimiento1.id = 1;
 
                 sendJsonResponse(exchange, 200, cuenta);
         }
