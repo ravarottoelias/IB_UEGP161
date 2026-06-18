@@ -1,0 +1,74 @@
+### Java ###
+# Archivos compilados
+*.class
+*.log
+
+# Paquetes y ejecutables
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Logs de errores de la JVM
+hs_err_pid*
+replay_pid*
+
+### Visual Studio Code ###
+# Configuración local del editor (se ignora todo excepto configuraciones compartidas útiles)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Historial local de archivos (extensión Local History)
+.history/
+
+# Archivos de espacio de trabajo (suelen ser locales)
+*.code-workspace
+
+### Maven / Gradle (si usas alguno) ###
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+### Sistemas Operativos ###
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
+.nfs*
+
+### Misceláneo ###
+# Archivos temporales y de backup
+*.tmp
+*.bak
+*.swp
+*~   
