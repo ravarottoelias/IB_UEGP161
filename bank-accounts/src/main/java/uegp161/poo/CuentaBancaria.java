@@ -2,6 +2,7 @@ package uegp161.poo;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.List;
 
 public class CuentaBancaria {
     private Integer numeroCuenta;
@@ -11,6 +12,9 @@ public class CuentaBancaria {
     private String moneda;
     private LocalDate fechaApertura;
     private String estado;
+    private Titular titular;
+    private Ejecutivo ejecutivo;
+    private List<Movimiento> movimientos;
 
     public CuentaBancaria() {
     }
@@ -69,6 +73,30 @@ public class CuentaBancaria {
 
     public void setEstado(String estado) {
         this.estado = estado;
+    }
+
+    public Ejecutivo getEjecutivo() {
+        return ejecutivo;
+    }
+
+    public void setEjecutivo(Ejecutivo ejecutivo) {
+        this.ejecutivo = ejecutivo;
+    }
+
+    public Titular getTitular() {
+        return titular;
+    }
+
+    public void setTitular(Titular titular) {
+        this.titular = titular;
+    }
+
+    public List<Movimiento> getMovimientos() {
+        return movimientos;
+    }
+
+    public void setMovimientos(List<Movimiento> movimientos) {
+        this.movimientos = movimientos;
     }
 
     
