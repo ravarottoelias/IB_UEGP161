@@ -41,13 +41,13 @@ public class Main {
         private static void pingPongHandler(HttpExchange exchange) throws IOException {
                 System.out.println("Ejecutando pingPongHandler() ...");
 
-                String response = "pong";
+                ApiResponse<String> apiResponse = new ApiResponse<>(
+                        200,
+                        "Ping exitoso",
+                        "pong"
+                );
 
-                exchange.sendResponseHeaders(200, response.getBytes().length);
-
-                try (OutputStream os = exchange.getResponseBody()) {
-                        os.write(response.getBytes());
-                }
+                sendJsonResponse(exchange, 200, apiResponse);
         }
 
 
@@ -56,8 +56,13 @@ public class Main {
 
                 CuentaBancaria cuenta = new CuentaBancaria();
 
+                ApiResponse<CuentaBancaria> apiResponse = new ApiResponse<>(
+                        200,
+                        "Detalle de cuenta",
+                        cuenta
+                );
 
-                sendJsonResponse(exchange, 200, cuenta);
+                sendJsonResponse(exchange, 200, apiResponse);
         }
 
         public static void cuentaEjecutivoHandler(HttpExchange exchange) throws IOException {
@@ -65,7 +70,13 @@ public class Main {
 
                 Ejecutivo ejecutivo = new Ejecutivo();
 
-                sendJsonResponse(exchange, 200, ejecutivo);
+                ApiResponse<Ejecutivo> apiResponse = new ApiResponse<>(
+                        200,
+                        "Detalle de ejecutivo",
+                        ejecutivo
+                );
+
+                sendJsonResponse(exchange, 200, apiResponse);
         }
 
         private static void cuentaTitularHandler(HttpExchange exchange) throws IOException {
@@ -73,7 +84,13 @@ public class Main {
 
                 Titular titular = new Titular();
 
-                sendJsonResponse(exchange, 200, titular);
+                ApiResponse<Titular> apiResponse = new ApiResponse<>(
+                        200,
+                        "Detalle de titular",
+                        titular
+                );
+
+                sendJsonResponse(exchange, 200, apiResponse);
         }
 
         private static void cuentaMovimientosHandler(HttpExchange exchange) throws IOException {
@@ -83,7 +100,13 @@ public class Main {
                 List<Movimiento> movimientos = new ArrayList<>();
                 movimientos.add(movimiento);
 
-                sendJsonResponse(exchange, 200, movimientos);
+                ApiResponse<List<Movimiento>> apiResponse = new ApiResponse<>(
+                        200,
+                        "Lista de movimientos",
+                        movimientos
+                );
+
+                sendJsonResponse(exchange, 200, apiResponse);
         }
 
 
