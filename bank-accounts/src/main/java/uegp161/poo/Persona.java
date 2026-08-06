@@ -1,13 +1,11 @@
 package uegp161.poo;
 
-import java.time.LocalDate;
-
 public class Persona {
 
     private String dni;
     private String nombre;
     private String apellido;
-    private LocalDate fechaNacimiento;
+    private String fechaNacimiento;
     private String email;
     private String telefono;
 
@@ -35,11 +33,11 @@ public class Persona {
         this.apellido = apellido;
     }
 
-    public LocalDate getFechaNacimiento() {
+    public String getFechaNacimiento() {
         return fechaNacimiento;
     }
 
-    public void setFechaNacimiento(LocalDate fechaNacimiento) {
+    public void setFechaNacimiento(String fechaNacimiento) {
         this.fechaNacimiento = fechaNacimiento;
     }
 

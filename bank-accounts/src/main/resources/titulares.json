@@ -1,0 +1,102 @@
+[
+  {
+    "dni": "30111222",
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "fechaNacimiento": "1988-04-10",
+    "email": "juan.perez@mail.com",
+    "telefono": "3624001001",
+    "fechaAltaCliente": "2022-03-15",
+    "categoriaCliente": "ORO"
+  },
+  {
+    "dni": "28999111",
+    "nombre": "Maria",
+    "apellido": "Lopez",
+    "fechaNacimiento": "1990-06-15",
+    "email": "maria.lopez@mail.com",
+    "telefono": "3624001002",
+    "fechaAltaCliente": "2021-08-10",
+    "categoriaCliente": "PLATA"
+  },
+  {
+    "dni": "27333111",
+    "nombre": "Carlos",
+    "apellido": "Fernandez",
+    "fechaNacimiento": "1985-12-01",
+    "email": "carlos.fernandez@mail.com",
+    "telefono": "3624001003",
+    "fechaAltaCliente": "2020-01-20",
+    "categoriaCliente": "BLACK"
+  },
+  {
+    "dni": "31555111",
+    "nombre": "Ana",
+    "apellido": "Suarez",
+    "fechaNacimiento": "1995-11-08",
+    "email": "ana.suarez@mail.com",
+    "telefono": "3624001004",
+    "fechaAltaCliente": "2023-05-12",
+    "categoriaCliente": "BRONCE"
+  },
+  {
+    "dni": "25444777",
+    "nombre": "Pedro",
+    "apellido": "Acosta",
+    "fechaNacimiento": "1978-09-30",
+    "email": "pedro.acosta@mail.com",
+    "telefono": "3624001005",
+    "fechaAltaCliente": "2019-10-18",
+    "categoriaCliente": "BLACK"
+  },
+  {
+    "dni": "33999444",
+    "nombre": "Lucia",
+    "apellido": "Benitez",
+    "fechaNacimiento": "1998-01-12",
+    "email": "lucia.benitez@mail.com",
+    "telefono": "3624001006",
+    "fechaAltaCliente": "2024-02-01",
+    "categoriaCliente": "SUELDO"
+  },
+  {
+    "dni": "24777111",
+    "nombre": "Roberto",
+    "apellido": "Silva",
+    "fechaNacimiento": "1975-05-05",
+    "email": "roberto.silva@mail.com",
+    "telefono": "3624001007",
+    "fechaAltaCliente": "2020-11-15",
+    "categoriaCliente": "PYME"
+  },
+  {
+    "dni": "40111888",
+    "nombre": "Sofia",
+    "apellido": "Ramirez",
+    "fechaNacimiento": "2004-09-22",
+    "email": "sofia.ramirez@mail.com",
+    "telefono": "3624001008",
+    "fechaAltaCliente": "2025-03-08",
+    "categoriaCliente": "UNIVERSITARIO"
+  },
+  {
+    "dni": "23111999",
+    "nombre": "Miguel",
+    "apellido": "Torres",
+    "fechaNacimiento": "1972-04-28",
+    "email": "miguel.torres@mail.com",
+    "telefono": "3624001009",
+    "fechaAltaCliente": "2018-07-01",
+    "categoriaCliente": "EMPRESA"
+  },
+  {
+    "dni": "29888777",
+    "nombre": "Elena",
+    "apellido": "Vargas",
+    "fechaNacimiento": "1989-10-11",
+    "email": "elena.vargas@mail.com",
+    "telefono": "3624001010",
+    "fechaAltaCliente": "2022-09-05",
+    "categoriaCliente": "PLATA"
+  }
+]

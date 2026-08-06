@@ -1,17 +1,15 @@
 package uegp161.poo;
 
-import java.time.LocalDate;
-
 public class Titular extends Persona {
 
-    private LocalDate fechaAltaCliente;
+    private String fechaAltaCliente;
     private String categoriaCliente;
 
-    public LocalDate getFechaAltaCliente() {
+    public String getFechaAltaCliente() {
         return fechaAltaCliente;
     }
 
-    public void setFechaAltaCliente(LocalDate fechaAltaCliente) {
+    public void setFechaAltaCliente(String fechaAltaCliente) {
         this.fechaAltaCliente = fechaAltaCliente;
     }
 

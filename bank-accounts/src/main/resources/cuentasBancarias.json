@@ -1,0 +1,342 @@
+[
+  {
+    "numeroCuenta": 100001,
+    "cbu": 2850590940090418135201,
+    "alias": "juan.casa",
+    "saldo": 254800.75,
+    "moneda": "ARS",
+    "fechaApertura": "2022-03-15",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "30111222",
+      "nombre": "Juan",
+      "apellido": "Perez",
+      "fechaNacimiento": "1988-04-10",
+      "email": "juan.perez@mail.com",
+      "telefono": "3624001001",
+      "fechaAltaCliente": "2022-03-15",
+      "categoriaCliente": "ORO"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": [
+      {
+        "id": 1,
+        "tipo": "TR_RECIBIDA",
+        "monto": 25000,
+        "moneda": "ARS",
+        "fecha": "2026-04-02",
+        "descripcion": "Pago cliente",
+        "cuentaDestino": "100001",
+        "titularDestino": "Juan Perez",
+        "cuentaOrigen": "500123",
+        "titularOrigen": "Carlos Gomez",
+        "estado": "APROBADO",
+        "idBancoOrigen": "BNA",
+        "idBancoDestino": "NBCH"
+      },
+      {
+        "id": 2,
+        "tipo": "COMPRA_DEB",
+        "monto": 5600,
+        "moneda": "ARS",
+        "fecha": "2026-04-03",
+        "descripcion": "Compra supermercado",
+        "cuentaOrigen": "100001",
+        "titularOrigen": "Juan Perez",
+        "estado": "APROBADO",
+        "idBancoOrigen": "NBCH",
+        "comercio": "Supermercado DIA",
+        "nroTarjeta": "1234567812345678"
+      }
+    ]
+  },
+  {
+    "numeroCuenta": 100002,
+    "cbu": 2850590940090418135202,
+    "alias": "maria.ahorro",
+    "saldo": 185000.00,
+    "moneda": "ARS",
+    "fechaApertura": "2021-08-10",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "28999111",
+      "nombre": "Maria",
+      "apellido": "Lopez",
+      "fechaNacimiento": "1990-06-15",
+      "email": "maria.lopez@mail.com",
+      "telefono": "3624001002",
+      "fechaAltaCliente": "2021-08-10",
+      "categoriaCliente": "PLATA"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100003,
+    "cbu": 2850590940090418135203,
+    "alias": "carlos.negocios",
+    "saldo": 92000.50,
+    "moneda": "USD",
+    "fechaApertura": "2020-01-20",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "27333111",
+      "nombre": "Carlos",
+      "apellido": "Fernandez",
+      "fechaNacimiento": "1985-12-01",
+      "email": "carlos@mail.com",
+      "telefono": "3624001003",
+      "fechaAltaCliente": "2020-01-20",
+      "categoriaCliente": "BLACK"
+    },
+    "ejecutivo": {
+      "dni": "23555444",
+      "nombre": "Diego",
+      "apellido": "Martinez",
+      "fechaNacimiento": "1979-02-15",
+      "email": "diego.martinez@banco.com",
+      "telefono": "3624551002",
+      "legajo": "E1002",
+      "sector": "Banca Premium",
+      "sucursal": "Casa Central"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100004,
+    "cbu": 2850590940090418135204,
+    "alias": "ana.familia",
+    "saldo": 45800.20,
+    "moneda": "ARS",
+    "fechaApertura": "2023-05-12",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "31555111",
+      "nombre": "Ana",
+      "apellido": "Suarez",
+      "fechaNacimiento": "1995-11-08",
+      "email": "ana@mail.com",
+      "telefono": "3624001004",
+      "fechaAltaCliente": "2023-05-12",
+      "categoriaCliente": "BRONCE"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100005,
+    "cbu": 2850590940090418135205,
+    "alias": "pedro.inversion",
+    "saldo": 805000.00,
+    "moneda": "USD",
+    "fechaApertura": "2019-10-18",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "25444777",
+      "nombre": "Pedro",
+      "apellido": "Acosta",
+      "fechaNacimiento": "1978-09-30",
+      "email": "pedro@mail.com",
+      "telefono": "3624001005",
+      "fechaAltaCliente": "2019-10-18",
+      "categoriaCliente": "BLACK"
+    },
+    "ejecutivo": {
+      "dni": "23555444",
+      "nombre": "Diego",
+      "apellido": "Martinez",
+      "fechaNacimiento": "1979-02-15",
+      "email": "diego.martinez@banco.com",
+      "telefono": "3624551002",
+      "legajo": "E1002",
+      "sector": "Banca Premium",
+      "sucursal": "Casa Central"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100006,
+    "cbu": 2850590940090418135206,
+    "alias": "lucia.sueldo",
+    "saldo": 96500.40,
+    "moneda": "ARS",
+    "fechaApertura": "2024-02-01",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "33999444",
+      "nombre": "Lucia",
+      "apellido": "Benitez",
+      "fechaNacimiento": "1998-01-12",
+      "email": "lucia@mail.com",
+      "telefono": "3624001006",
+      "fechaAltaCliente": "2024-02-01",
+      "categoriaCliente": "SUELDO"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100007,
+    "cbu": 2850590940090418135207,
+    "alias": "roberto.pyme",
+    "saldo": 650000.90,
+    "moneda": "ARS",
+    "fechaApertura": "2020-11-15",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "24777111",
+      "nombre": "Roberto",
+      "apellido": "Silva",
+      "fechaNacimiento": "1975-05-05",
+      "email": "roberto@mail.com",
+      "telefono": "3624001007",
+      "fechaAltaCliente": "2020-11-15",
+      "categoriaCliente": "PYME"
+    },
+    "ejecutivo": {
+      "dni": "24666777",
+      "nombre": "Mariano",
+      "apellido": "Ruiz",
+      "fechaNacimiento": "1983-03-18",
+      "email": "mariano.ruiz@banco.com",
+      "telefono": "3624551003",
+      "legajo": "E1003",
+      "sector": "Empresas",
+      "sucursal": "Villa Ángela"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100008,
+    "cbu": 2850590940090418135208,
+    "alias": "sofia.universidad",
+    "saldo": 15400.00,
+    "moneda": "ARS",
+    "fechaApertura": "2025-03-08",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "40111888",
+      "nombre": "Sofia",
+      "apellido": "Ramirez",
+      "fechaNacimiento": "2004-09-22",
+      "email": "sofia@mail.com",
+      "telefono": "3624001008",
+      "fechaAltaCliente": "2025-03-08",
+      "categoriaCliente": "UNIVERSITARIO"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100009,
+    "cbu": 2850590940090418135209,
+    "alias": "miguel.empresa",
+    "saldo": 1280000.00,
+    "moneda": "USD",
+    "fechaApertura": "2018-07-01",
+    "estado": "ACTIVA",
+    "titular": {
+      "dni": "23111999",
+      "nombre": "Miguel",
+      "apellido": "Torres",
+      "fechaNacimiento": "1972-04-28",
+      "email": "miguel@mail.com",
+      "telefono": "3624001009",
+      "fechaAltaCliente": "2018-07-01",
+      "categoriaCliente": "EMPRESA"
+    },
+    "ejecutivo": {
+      "dni": "24666777",
+      "nombre": "Mariano",
+      "apellido": "Ruiz",
+      "fechaNacimiento": "1983-03-18",
+      "email": "mariano.ruiz@banco.com",
+      "telefono": "3624551003",
+      "legajo": "E1003",
+      "sector": "Empresas",
+      "sucursal": "Villa Ángela"
+    },
+    "movimientos": []
+  },
+  {
+    "numeroCuenta": 100010,
+    "cbu": 2850590940090418135210,
+    "alias": "elena.ahorro",
+    "saldo": 78350.30,
+    "moneda": "ARS",
+    "fechaApertura": "2022-09-05",
+    "estado": "BLOQUEADA",
+    "titular": {
+      "dni": "29888777",
+      "nombre": "Elena",
+      "apellido": "Vargas",
+      "fechaNacimiento": "1989-10-11",
+      "email": "elena@mail.com",
+      "telefono": "3624001010",
+      "fechaAltaCliente": "2022-09-05",
+      "categoriaCliente": "PLATA"
+    },
+    "ejecutivo": {
+      "dni": "22123456",
+      "nombre": "Laura",
+      "apellido": "Gomez",
+      "fechaNacimiento": "1980-08-20",
+      "email": "laura.gomez@banco.com",
+      "telefono": "3624551001",
+      "legajo": "E1001",
+      "sector": "Banca Personas",
+      "sucursal": "Resistencia Centro"
+    },
+    "movimientos": []
+  }
+]

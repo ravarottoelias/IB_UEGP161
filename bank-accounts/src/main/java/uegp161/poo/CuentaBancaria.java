@@ -10,7 +10,7 @@ public class CuentaBancaria {
     private String alias;
     private double saldo;
     private String moneda;
-    private LocalDate fechaApertura;
+    private String fechaApertura;
     private String estado;
     private Titular titular;
     private Ejecutivo ejecutivo;
@@ -99,5 +99,4 @@ public class CuentaBancaria {
         this.movimientos = movimientos;
     }
 
-    
 }
